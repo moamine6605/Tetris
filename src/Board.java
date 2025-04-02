@@ -239,7 +239,6 @@ public class Board extends JPanel implements ActionListener {
 
     private void drawBoard(Graphics g) {
         // ... (drawBoard remains the same) ...
-        Dimension size = getSize(); // Get current panel size
         int boardPixelHeight = BOARD_HEIGHT * BLOCK_SIZE;
 
         // Draw landed pieces
