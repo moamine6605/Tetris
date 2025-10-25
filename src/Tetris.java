@@ -13,7 +13,7 @@ public class Tetris extends JFrame {
         board = new Board(this);
         add(board);
 
-        setTitle("Simple Tetris");
+        setTitle("Tetris");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setResizable(false); // Good practice for this layout
 
